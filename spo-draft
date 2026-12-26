@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 group-title="IPL ChromeCast", IPL HS (Hindi) HD
+http://live12.akt.hotstarcdn.net/hls/live/2003704/ipl2019/hin/15mindvrm0124april2019/master_4.m3u8
+#EXTINF:-1 group-title="IPL ChromeCast", IPL HS (Hindi) FHD
+http://live12.akt.hotstarcdn.net/hls/live/2003704/ipl2019/hin/15mindvrm0124april2019/master_5.m3u8
+#EXTINF:-1 group-title="IPL ChromeCast", IPL HS (English) HD
+http://live11.akt.hotstarcdn.net/hls/live/2003693/ipl2019/eng/15mindvrm0124april2019/master_4.m3u8
+#EXTINF:-1 group-title="IPL ChromeCast", IPL HS (English) FHD
+http://live11.akt.hotstarcdn.net/hls/live/2003693/ipl2019/eng/15mindvrm0124april2019/master_5.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://104.200.153.219:80/StarSports_Hd1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd4/playlist.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd3/playlist.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd2/playlist.m3u8
+#EXTINF:-1 group-title="IPL",$ Star Sports 1 HD
+http://195.181.169.120/StarSports_Hd1/playlist.m3u8
+#EXTINF:-1 group-title="IPL",064. StarSports1 Hindi HD 3
+http://sngprecdnems15.cdnsrv.jio.com/jiotvstb.live.cdn.jio.com/Star_Sports_3/Star_Sports_3_JSRV2_1200.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|useragent="AppleWebKit/JioTV/537.36"
+#EXTINF:-1 group-title="IPL",065. StarSports1 Hindi FHD 1
+http://sngprecdnems13.cdnsrv.jio.com/jiotvstb.live.cdn.jio.com/Star_Sports_3/Star_Sports_3_JSRV2_4000.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|useragent="AppleWebKit/JioTV/537.36"
+#EXTINF:-1 group-title="IPL",065. StarSports1 Hindi FHD 2
+http://sngprecdnems16.cdnsrv.jio.com/jiotvstb.live.cdn.jio.com/Star_Sports_3/Star_Sports_3_JSRV2_4000.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|useragent="AppleWebKit/JioTV/537.36"
+#EXTINF:-1 group-title="IPL",065. StarSports1 Hindi FHD 3
+http://sngprecdnems15.cdnsrv.jio.com/jiotvstb.live.cdn.jio.com/Star_Sports_3/Star_Sports_3_JSRV2_4000.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|useragent="AppleWebKit/JioTV/537.36"
+#EXTINF:-1 group-title="IPL",066. StarSports1 (HS) 360p
+http://mumsite.cdnsrv.jio.com/hotstar.live.cdn.jio.com/hotstar_isl/sshd1livetv/master_184.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|user-agent="JioTV Adobe Primetime"
+#EXTINF:-1 group-title="IPL",066. StarSports1 (HS) 720p
+http://mumsite.cdnsrv.jio.com/hotstar.live.cdn.jio.com/hotstar_isl/sshd1livetv/master_800.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|user-agent="JioTV Adobe Primetime"
+#EXTINF:-1 group-title="IPL",067. StarSports2 (HS) 360p
+http://mumsite.cdnsrv.jio.com/hotstar.live.cdn.jio.com/hotstar_isl/sshd2livetv/master_184.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|user-agent="JioTV Adobe Primetime"
+#EXTINF:-1 group-title="IPL",067 StarSports2 (HS) 720p
+http://mumsite.cdnsrv.jio.com/hotstar.live.cdn.jio.com/hotstar_isl/sshd2livetv/master_800.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|user-agent="JioTV Adobe Primetime"
+#EXTINF:-1 group-title="IPL",068 StarSports Hindi (HS) 720p
+http://smumcdnems03.cdnsrv.jio.com/hotstar.live.cdn.jio.com/hotstar_isl/sshindi/master_800.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|user-agent="JioTV Adobe Primetime"
+#EXTINF:-1 group-title="IPL",068 StarSports Hindi (HS) 360p
+http://smumcdnems03.cdnsrv.jio.com/hotstar.live.cdn.jio.com/hotstar_isl/sshindi/master_184.m3u8?jct=H3bVPDoZkXrRjADgylrLPg&pxe=1560552085&st=2rABpyTLSDzkoYSlKcWJhg|user-agent="JioTV Adobe Primetime"
