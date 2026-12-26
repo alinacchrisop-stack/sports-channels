@@ -11,33 +11,26 @@ https://edge4-moblive.yuppcdn.net/transsd/smil:itn43.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperSportCricket.za" tvg-logo="https://wikimedia.org" group-title="Sports",SuperSport Cricket
 https://catowrap.live/mrgamingsscric.m3u8
 
-#EXTINF:-1 tvg-id="StarSports1HD.in" tvg-logo="https://wikimedia.org" group-title="Sports",Star Sports 1 HD
-http://41.205.93.154/STARSPORTS1/index.m3u8
+#EXTINF:-1 tvg-id="StarSports1HD.in@HD" tvg-logo="https://commons.wikimedia.org/wiki/File:Star_Sports_1_HD.png" group-title="Sports",Star Sports 1 HD
+http://116.90.120.149:8000/play/a0ba/index.m3u8
 
-#EXTINF:-1 tvg-id="StarSports1Hindi.in@HD" tvg-logo="https://wikimedia.org" group-title="Sports",Star Sports 1 Hindi HD
-https://www.mediaserver.express/live/leBJgTqj/index.m3u8
+#EXTINF:-1 tvg-id="StarSports1Hindi.in@HD" tvg-logo="http://logo.protv.cc/picons/logos/STAR-SPORTS-1-HINDI-HD.jpg" group-title="Sports",Star Sports 1 Hindi HD
+http://103.157.248.140:8000/play/a01m/index.m3u8
 
-#EXTINF:-1 tvg-id="StarSports2.in@HD" tvg-logo="https://wikimedia.org" group-title="Sports",Star Sports 2 HD
-http://50.7.237.7:8080/STARSPORTS2HD/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-id="StarSports2Hindi.in@HD" tvg-logo=https://commons.wikimedia.org/wiki/File:Star_Sports_2.png" group-title="Sports",Star Sports 2 Hindi
+http://tvn1.chowdhury-shaheb.com/starsport2/index.m3u8
 
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" group-title="Sports",Star Sports Select 1 HD
-http://111.88.7.92:8000/play/a05a/index.m3u8
+#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/uzspvbf.png" group-title="Sports",Star Sports Select 1 HD
+http://116.90.120.149:8000/play/a0cl/index.m3u8
 
-#EXTINF:-1 tvg-id="StarSportsSelect2.in@HD" tvg-logo="https://wikimedia.org" group-title="Sports",Star Sports Select 2 HD
-http://103.151.60.162:2122/play/a027/index.m3u8?hls
+#EXTINF:-1 tvg-id="StarSportsSelect2.in@HD" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/star-sports-select-2-hd-in.png" group-title="Sports",Star Sports Select 2 HD
+http://116.90.120.149:8000/play/a0cm/index.m3u8
 
-#EXTINF:-1 tvg-id="SkySportsCricket.uk@HD" tvg-logo="https://wikimedia.org" group-title="Sports",Sky Sports Cricket
-http://31.220.41.86:8081/live/skysports-cricket1.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.ie@SD" tvg-logo="https://wikimedia.org" group-title="Sports",Sky Sports Cricket
+https://leaf.highfly.dev/m3u/now-sky-sports-cricket/live.m3u8
 
 #EXTINF:-1 tvg-id="Sports181HD.in" tvg-logo="https://wikipedia.org" group-title="Sports",Sports18 1 HD
 https://prod-ent-live-gm.jiocinema.com/bpk-tv/Sports18_1_HD_voot_MOB/Fallback/index.m3u8
-
-
-#EXTINF:-1 tvg-id="AstroCricket.my" tvg-logo="https://wikimedia.org" group-title="Sports",Astro Cricket
-https://m2.ballnaja.com:8443/ASTRO_CRICKET/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="TSports.bd" tvg-logo="https://wikimedia.org" group-title="Sports",T Sports HD
-https://iptvcable.netlify.app/Altogether-007/Tsports.m3u8
 
 #EXTINF:-1 tvg-id="GeoSuper.pk" tvg-logo="https://wikimedia.org" group-title="Sports",Geo Super
 http://221.120.204.4/geo-super-LOCKLE/tracks-v1a1/index.m3u8
